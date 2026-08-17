@@ -22,6 +22,12 @@ Feel free to reach out if you’d like to discuss research topics or collaborate
 ## 📝 Publications 
 <span class='anchor' id='pub'></span>
 
+### 2026
+
+- <span style="font-size: 14.5px;"> \[ICDE\] **RL-Paxos**: Relieving the Leader’s Burden with Efficient Task Offloading in Distributed Consensus. Chenhao Zhang, Jinquan Wang, **Meng Han**, Bing Wei, Xiaojian Liao, et al. 🔗[[Link]](https://doi.org/10.1109/icde65706.2026.00101)</span>
+
+- <span style="font-size: 14.5px;"> \[TCAD\] **AMS**: Pushing the Limits of Attention Acceleration with Dynamic Multi-level Structured Sparsity. Zixuan Wang, Chang Shu, Weiyi Sun, Bao Zhu, Tairan Zhang, **Meng Han**, Xiao Li, Liangwei Li, Jianfeng Zhu, Shaojun Wei, and Leibo Liu. 🔗[[Link]](https://ieeexplore.ieee.org/document/11575604)</span>
+
 ### 2025
 
 - <span style="font-size: 14.5px;"> \[MICRO\] **PointISA**: ISA-Extensions for Efficient Point Cloud Analytics via Architecture and Algorithm Co-Design. **Meng Han**, Liang Wang, Limin Xiao, Hao Zhang, Bowen Jiang, Xilong Xie, Jianfeng Zhu, Shaojun Wei, and Leibo Liu. 🔗[[Link]](https://dl.acm.org/doi/10.1145/3725843.3756122)</span>
@@ -53,3 +59,10 @@ Feel free to reach out if you’d like to discuss research topics or collaborate
 ### 2023
 
 - <span style="font-size: 14.5px;"> \[TCAD\] **QuickFPS**: Architecture and Algorithm Co-Design for Farthest Point Sampling in Large-Scale Point Clouds. **Meng Han**, Liang Wang, Limin Xiao, Hao Zhang, Chenhao Zhang, Xiangrong Xu, Jianfeng Zhu. 🔗[[Link]](https://ieeexplore.ieee.org/document/10122654)</span>
+
+## 📝 Academic Service
+<span class='anchor' id='service'></span>
+
+- <span style="font-size: 14.5px;"> **Reviewer** for NAS 2026 (International Conference on Networking, Architecture, and Storage)</span>
+- <span style="font-size: 14.5px;"> **Reviewer** for TCAS-II (IEEE Transactions on Circuits and Systems II: Express Briefs)</span>
+- <span style="font-size: 14.5px;"> **Artifact Evaluation Reviewer** for MICRO 2026 (IEEE/ACM International Symposium on Microarchitecture)</span>

@@ -61,4 +61,6 @@ Teaching
   
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Reviewer for NAS 2026 (International Conference on Networking, Architecture, and Storage)
+* Reviewer for TCAS-II (IEEE Transactions on Circuits and Systems II: Express Briefs)
+* Artifact Evaluation Reviewer for MICRO 2026 (IEEE/ACM International Symposium on Microarchitecture)
